@@ -1,4 +1,4 @@
-### Open311 Implementation
+### Open311 API
 
 City Feedback Hub Open311 implementation is based on the specification: http://dev.hel.fi/apis/open311/.
 But there are both limitations and additions.
