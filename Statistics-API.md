@@ -31,6 +31,8 @@ closed | Amount of closed feedbacks handled by this service
 avg_sec | Average amount of seconds required by this service to fix issue
 median_sec | Median value of seconds required by this service to fix issue 
 
+<br>
+
 #### Show statistics for all services
 
 `GET http://feedback.hel.ninja/api/v1/statistics/services/`
@@ -56,6 +58,8 @@ median_sec | Median value of seconds required by this service to fix issue
    }
 ]
 ```
+
+<br>
 
 #### Show statistics for specific agency
 
@@ -84,6 +88,8 @@ total | Total amount of feedbacks related to this agency
 closed | Amount of closed feedbacks handled by this agency
 avg_sec | Average amount of seconds required by this agency to fix issue
 median_sec | Median value of seconds required by this agency to fix issue 
+
+<br>
 
 #### Show statistics for all agencies
 
