@@ -20,6 +20,17 @@
 }
 ```
 
+**Response fields:**
+
+Field name | Description
+----|----
+service_code | Service code
+service_name | Service name
+total | Total amount of feedbacks related to this service
+closed | Amount of closed feedbacks handled by this service
+avg_sec | Average amount of seconds required by this service to fix issue
+median_sec | Median value of seconds required by this service to fix issue 
+
 #### Show statistics for all services
 
 `GET http://feedback.hel.ninja/api/v1/statistics/services/`
@@ -64,7 +75,15 @@
    "avg_sec":1060083
 }
 ```
+**Response fields:**
 
+Field name | Description
+----|----
+agency_responsible | Name of responsible agency
+total | Total amount of feedbacks related to this agency
+closed | Amount of closed feedbacks handled by this agency
+avg_sec | Average amount of seconds required by this agency to fix issue
+median_sec | Median value of seconds required by this agency to fix issue 
 
 #### Show statistics for all agencies
 
