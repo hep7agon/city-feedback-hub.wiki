@@ -46,11 +46,46 @@
 ]
 ```
 
+#### Show statistics for specific agency
+
+`GET http://feedback.hel.ninja/api/v1/statistics/agencies/:agency_responsible`
+
+**Request example:**
+
+`GET http://feedback.hel.ninja/api/v1/statistics/agencies/Kaupunginkanslia`
+
+**Response example:**
+```javascript
+{  
+   "agency_responsible":"Kaupunginkanslia",
+   "total":82,
+   "closed":81,
+   "median_sec":62964,
+   "avg_sec":1060083
+}
+```
+
 
 #### Show statistics for all agencies
 
 `GET http://feedback.hel.ninja/api/v1/statistics/agencies`
 
-#### Show statistics for specific agency
-
-`GET http://feedback.hel.ninja/api/v1/statistics/agencies/:agency_responsible`
+**Response example:**
+```javascript
+[  
+   {  
+      "agency_responsible":"Rakennusvirasto",
+      "total":5373,
+      "closed":5370,
+      "median_sec":372215,
+      "avg_sec":4481577
+   },
+   {  
+      "agency_responsible":"Kaupunkisuunnitteluvirasto",
+      "total":296,
+      "closed":284,
+      "median_sec":873010,
+      "avg_sec":4543779
+   }
+]
+```
