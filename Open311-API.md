@@ -24,7 +24,7 @@ But there are both limitations and additions.
 - `vote_counter`: number of votes for this request
 - `id`: internal City Feedback Hub id of the request
 
-**Request example:**
+**Getting feedbacks request example:**
 
 `GET http://feedback.hel.ninja/api/v1/requests.json/?&start_date=2015-04-08T21:34:32.865Z&end_date=2016-04-08T21:34:32.867Z&lat=60.218300&long=24.891209&radius=1000&status=open&order_by=distance`
 
