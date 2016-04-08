@@ -9,6 +9,9 @@
 `GET http://feedback.hel.ninja/api/v1/statistics/services/171`
 
 **Response example:**
+
+`Content-Type: application/json`
+
 ```javascript
 {  
    "service_code":171,
@@ -38,6 +41,9 @@ median_sec | Median value of seconds required by this service to fix issue
 `GET http://feedback.hel.ninja/api/v1/statistics/services/`
 
 **Response example:**
+
+`Content-Type: application/json`
+
 ```javascript
 [  
    {  
@@ -70,6 +76,9 @@ median_sec | Median value of seconds required by this service to fix issue
 `GET http://feedback.hel.ninja/api/v1/statistics/agencies/Kaupunginkanslia`
 
 **Response example:**
+
+`Content-Type: application/json`
+
 ```javascript
 {  
    "agency_responsible":"Kaupunginkanslia",
@@ -96,6 +105,9 @@ median_sec | Median value of seconds required by this agency to fix issue
 `GET http://feedback.hel.ninja/api/v1/statistics/agencies`
 
 **Response example:**
+
+`Content-Type: application/json`
+
 ```javascript
 [  
    {  
